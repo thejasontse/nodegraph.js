@@ -66,8 +66,11 @@ Every call re-renders and records one undo step.
   of a selected node to resize.
 - **Bend edges**: drag a segment grip; double-click a grip to collapse a run;
   drag an edge label to slide it.
-- **Pan / zoom**: middle-drag to pan, wheel to zoom at the cursor. Everything
-  snaps to a 20 px grid.
+- **Pan / zoom**: middle-drag or Alt + left-drag (touchpad-friendly) to pan, wheel
+  to zoom at the cursor. Everything snaps to a 20 px grid.
+- **Touch**: one finger on empty canvas pans (no marquee); tap a node to select,
+  then drag it (or another selected node) to move; two fingers pinch to zoom.
+  Motion is clamped so content stays on screen.
 - **Keyboard**: `Ctrl/Cmd + A` select all, `C`/`V` copy/paste, `Z`/`Shift+Z`/`Y`
   undo/redo, `Delete` removes the selection, `Esc` cancels.
 - **Context menu**: right-click or double-click empty canvas.
